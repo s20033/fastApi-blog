@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "title": "Getting Started with FastAPI",
+    "author": "John Doe",
+    "content": "FastAPI is a modern, high-performance web framework for building APIs with Python 3.7+ based on standard Python type hints. It is designed to be easy to use and to provide automatic interactive documentation using OpenAPI and JSON Schema. In this post we cover installation, project structure, and how to define path operations using decorators and type-annotated function parameters. You will learn how dependency injection, request validation, and asynchronous endpoints work together to provide robust and maintainable APIs.\n\nWe also walk through practical examples such as creating models with Pydantic, integrating with an async database using SQLAlchemy or Tortoise ORM, and securing endpoints with OAuth2 and JWTs. Tips for testing FastAPI applications with pytest and TestClient are provided, along with guidance on deployment options (Uvicorn, Gunicorn, containers) and performance tuning for production workloads.",
+    "created_at": "2024-01-15T10:30:00Z",
+    "category":"Notes",
+    "tags": ["fastapi", "python", "web-development"]
+  },
+  {
+    "id": 2,
+    "title": "Python Best Practices",
+    "author": "Jane Smith",
+    "content": "Writing clean and efficient Python code involves following conventions like PEP8 for style and using meaningful variable and function names. This post discusses structuring projects with virtual environments, dependency management with pip or poetry, and leveraging type hints to improve readability and tooling support. We examine idiomatic patterns such as list comprehensions, context managers for resource handling, and avoiding mutable default arguments.\n\nBeyond syntax, we cover testing strategies (unit, integration), continuous integration setups, and profiling tools to identify performance bottlenecks. The article also emphasizes code reviews, documentation with docstrings and Sphinx, and using linters and formatters (flake8, black) to maintain code quality in teams.",
+    "created_at": "2024-01-16T14:20:00Z",
+    "category":"News",
+    "tags": ["python", "coding", "best-practices"]
+  },
+  {
+    "id": 3,
+    "title": "Database Design Fundamentals",
+    "author": "Mike Johnson",
+    "content": "Good database design begins with understanding the data shape and access patterns for your application. This post explains key concepts such as entities, relationships, primary and foreign keys, and the importance of normalization to eliminate redundancy and maintain data integrity. We walk through the normal forms (1NF, 2NF, 3NF) with practical examples and discuss when denormalization might be appropriate for read-heavy workloads.\n\nThe article also covers indexing strategies, transaction isolation levels, and considerations for scaling databases, including sharding and replication. Practical guidance is provided for choosing between relational and NoSQL databases based on consistency, availability, and partition tolerance requirements, along with migration strategies and backup practices.",
+    "created_at": "2024-01-17T09:15:00Z",
+    "category":"Article",
+    "tags": ["database", "sql", "design"]
+  },
+  {
+    "id": 4,
+    "title": "REST API Design Patterns",
+    "author": "Sarah Williams",
+    "content": "Designing RESTful APIs requires careful consideration of resources, URIs, and HTTP methods. This post outlines best practices for designing clear and consistent endpoints, using proper status codes, and modeling relationships between resources. Topics include versioning strategies, pagination, filtering, and sorting, as well as idempotency and safe operations to ensure reliable client-server interactions.\n\nSecurity and monitoring are discussed, covering authentication schemes (OAuth2, API keys), input validation, rate limiting, and logging. We also compare REST with alternative architectures like GraphQL and gRPC, explaining when each is appropriate, and provide guidance on documenting APIs effectively with OpenAPI/Swagger to improve developer experience.",
+    "created_at": "2024-01-18T16:45:00Z",
+    "category":"Notes",
+    "tags": ["rest-api", "api-design", "web-services"]
+  },
+  {
+    "id": 5,
+    "title": "Docker Containerization Guide",
+    "author": "Alex Brown",
+    "content": "Containerization with Docker helps package applications and their dependencies into reproducible units that run consistently across environments. This guide walks through writing effective Dockerfiles, minimizing image size with multi-stage builds, and following security best practices like running non-root users and scanning images for vulnerabilities. We also cover local development workflows using docker-compose to orchestrate multi-container setups.\n\nFor production, the article explores orchestration with Kubernetes, strategies for managing secrets, persistent storage, and networking concerns. It provides tips for CI/CD integration, image registries, and monitoring containerized applications to ensure reliability and observability in distributed deployments.",
+    "created_at": "2024-01-19T11:30:00Z",
+    "category":"Essay",
+    "tags": ["docker", "containerization", "devops"]
+  },
+  {
+    "id": 6,
+    "title": "Testing Strategies for Production Code",
+    "author": "Emma Davis",
+    "content": "A solid testing strategy combines unit, integration, and end-to-end tests to ensure code correctness and reliability. This article explains how to write fast, isolated unit tests using mocks and fixtures, while emphasizing maintainability and clear assertions. For integration tests, we demonstrate testing interactions with databases and external services using test containers or in-memory alternatives, and how to keep these tests deterministic.\n\nWe also discuss end-to-end testing for user flows, selecting appropriate tools (Selenium, Playwright), and balancing test coverage with test execution time. Guidance is included on implementing continuous testing in CI pipelines, test data management, flaky test mitigation, and measuring test quality with metrics like code coverage and mutation testing.",
+    "created_at": "2024-01-20T13:00:00Z",
+    "category":"Journal",
+    "tags": ["testing", "quality-assurance", "python"]
+  }
+]

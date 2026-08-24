@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="hero-section text-center">
+    <div class="container">
+        <h1 class="display-4">Oops...  {{ status_code }} </h1>
+        <p class="lead mt-3 mx-auto" style="max-width: 46ch; color: var(--ink-soft); text-align: center;">
+            {{ message }}
+        </p>
+        <a href="/" class="btn btn-primary mt-4">Return to Home</a>
+    </div>
+</div>
+{% endblock %}  

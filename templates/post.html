@@ -1,0 +1,37 @@
+{% extends "base.html" %}
+{% block title %}The Dispatch — {{ title }}{% endblock %}
+
+{% block content %}
+
+        <main class="post-shell">
+            <div class="container">
+                    <article class="post-hero">
+                        <div class="post-breadcrumb">
+                            <a href="/">Home</a>
+                            <span>/</span>
+                            <a href="/posts">Blog</a>
+                            <span>/</span>
+                            <span>Article</span>
+                        </div>
+                        <span class="eyebrow">Featured story</span>
+                        <h1>{{ post.title }}</h1>
+                    
+                    </article>
+
+                    <article class="post-article">
+                        <div class="post-feature">
+                        </div>
+
+                        <div class="post-content">
+                            {{ post.content }}
+                        </div>
+
+                        <div class="post-actions">
+                            <a href="/posts" class="btn btn-primary">Read more articles</a>
+                            <a href="/" class="btn btn-secondary">Return home</a>
+                        </div>
+                    </article>
+                   
+            </div>
+        </main>
+{% endblock %}

@@ -1,0 +1,67 @@
+{% extends "base.html" %}
+
+{% block title %}
+The Dispatch — A Journal
+{% endblock %}
+
+{% block content %}
+
+<!-- Hero -->
+<section class="hero-section">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-lg-8">
+                <span class="hero-eyebrow">Latest Dispatch</span>
+                <h1>Welcome to The&nbsp;Dispatch</h1>
+                <p class="lead mt-3" style="max-width: 46ch; color: var(--ink-soft);">
+                    Field notes, essays, and running commentary — the latest posts, straight off the wire.
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<article class="container pb-5">
+
+    <div class="section-label">
+        <span class="rule"></span>
+        <span>Recent Posts</span>
+    </div>
+
+    {% set badge_classes = ['badge-custom', 'badge-mint', 'badge-sky', 'badge-mustard', 'badge-peach'] %}
+
+    <div class="row">
+        {% for post in posts %}
+            <div class="col-md-4 mb-4">
+                <div class="blog-card">
+                    <img src="{{url_for('static',path ='/images/image.png')}}" class="rounded-circle position-absolute top-3 start-3 translate-middle border border-2 border-white shadow"
+         style="width: 56px; height: 56px; object-fit: cover;" alt="{{ post.title }}">
+                    <div class="card-body d-flex flex-column">
+                        <div class="card-meta">
+                            <span class="badge {{ badge_classes[loop.index0 % badge_classes|length] }}">
+                                {{ post.category|default('Notes') }}
+                            </span>
+                            {% if post.date %}
+                                <span>{{ post.date }}</span>
+                            {% endif %}
+                        </div>
+                        <h5 class="card-title">{{ post.title }}</h5>
+                        <p class="card-text flex-grow-1">{{ post.summary }}</p>
+                        <a href="{{url_for('post_page', post_id=post.id)}}" class="read-more">
+                            Read More <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        {% else %}
+            <div class="col-12">
+                <p class="text-center" style="color: var(--ink-soft);">
+                    No posts yet — check back soon.
+                </p>
+            </div>
+        {% endfor %}
+    </div>
+
+</article>
+
+{% endblock %}
